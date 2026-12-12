@@ -20,7 +20,7 @@ PowerShell (Get-FileHash, Select-String, Measure-Object, Group-Object), ipinfo.i
 ## Findings
 - **159,908** failed login attempts (FTP status 530), all from a single IP: `211.100.100.200`.
 - **2** successful logins (FTP status 230).
-- The same IP appears in both the failed and successful login lists, which indicates the attacker gained access.
+- The same IP appears in both the failed and successful login lists, which suggests the attacker gained access (event order was not verified).
 - The IP geolocates to Beijing, China (AS4847, China Networks Inter-Exchange). Geolocation shows where an IP is registered, not who the actor is.
 - The log format has no username field, so the targeted account could not be determined from this data.
 
@@ -43,7 +43,7 @@ PowerShell (Get-FileHash, Select-String, Measure-Object, Group-Object), ipinfo.i
 
 **Step 3: Failed login count**
 
-<img width="1872" height="306" alt="step3-failed-login-count" src="https://github.com/user-attachments/assets/7c84578e-0258-428e-a5c7-0f14ad0ee10d" />
+<img width="1878" height="308" alt="step3-failed-login-count-clean" src="https://github.com/user-attachments/assets/ea0cc18d-cfc6-45eb-a2d6-e6358c3593cb" />
 
 **Step 4: Failed logins grouped by IP**
 
