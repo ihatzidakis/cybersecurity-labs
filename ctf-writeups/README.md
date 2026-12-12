@@ -39,7 +39,7 @@ PowerShell (Get-FileHash, Select-String, Measure-Object, Group-Object), ipinfo.i
 
 **Step 2: Log header fields**
 
-<img width="752" height="322" alt="step2-log-header-fields" src="https://github.com/user-attachments/assets/6a153836-6dcc-4a3d-a698-714e2a940711" />
+<img width="1776" height="156" alt="step2-log-header-fields-clean" src="https://github.com/user-attachments/assets/f933f66c-8093-4cfd-b227-cfe71d9eedec" />
 
 **Step 3: Failed login count**
 
