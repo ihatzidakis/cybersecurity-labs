@@ -41,6 +41,10 @@ PowerShell (Get-FileHash, Select-String, Measure-Object, Group-Object), ipinfo.i
 
 <img width="752" height="322" alt="step2-log-header-fields" src="https://github.com/user-attachments/assets/6a153836-6dcc-4a3d-a698-714e2a940711" />
 
+**Step 3: Failed login count**
+
+<img width="1872" height="306" alt="step3-failed-login-count" src="https://github.com/user-attachments/assets/7c84578e-0258-428e-a5c7-0f14ad0ee10d" />
+
 **Step 4: Failed logins grouped by IP**
 
 <img width="730" height="430" alt="step4-failed-logins-by-ip" src="https://github.com/user-attachments/assets/7c1b6e9f-26f8-4134-af77-05456cff4cca" />
