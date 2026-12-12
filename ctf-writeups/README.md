@@ -25,7 +25,7 @@ PowerShell (Get-FileHash, Select-String, Measure-Object, Group-Object), ipinfo.i
 - The log format has no username field, so the targeted account could not be determined from this data.
 
 ## Takeaways
-- A very high number of failed logins from one IP, followed by a success from the same IP, is a classic brute-force pattern.
+- A very high number of failed logins from one IP, along with a success from the same IP, is a classic brute-force pattern (the order of events should be confirmed with timestamps).
 - **Detection:** alert on a high rate of 530 responses from one source, and correlate with a later 230 from the same source.
 - **Prevention:** account lockout, IP rate limiting or blocking, and moving from FTP to SFTP/FTPS, since FTP sends credentials unencrypted.
 - **Limitations:** my searches matched the status codes anywhere in a line rather than only in the status field, and the overlap check shows the IP in both lists but not the order of events. With more time I'd parse the `sc-status` field directly and compare timestamps.
