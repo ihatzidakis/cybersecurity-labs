@@ -55,8 +55,9 @@ PowerShell (Get-FileHash, Select-String, Measure-Object, Group-Object), ipinfo.i
 
 **Step 6: Overlap check**
 
-<img width="748" height="424" alt="step6-overlap-check" src="https://github.com/user-attachments/assets/fff10a2d-6f9e-4c18-8065-c8af5ca068ef" />
+<img width="1638" height="218" alt="step6-overlap-check-clean" src="https://github.com/user-attachments/assets/38dac335-4664-4c1d-9e5f-66fd9675629f" />
 
 **Step 7: IP geolocation**
 
-<img width="762" height="458" alt="step7-ip-geolocation" src="https://github.com/user-attachments/assets/29969536-91a0-4ed4-a413-a49677c4d793" />
+<img width="1608" height="426" alt="step7-ip-geolocation-clean" src="https://github.com/user-attachments/assets/490b63aa-21fd-4f82-8d3d-49ae86c2ed42" />
+
