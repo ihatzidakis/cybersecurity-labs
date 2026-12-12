@@ -30,3 +30,29 @@ PowerShell (Get-FileHash, Select-String, Measure-Object, Group-Object), ipinfo.i
 - **Prevention:** account lockout, IP rate limiting or blocking, and moving from FTP to SFTP/FTPS, since FTP sends credentials unencrypted.
 - **Limitations:** my searches matched the status codes anywhere in a line rather than only in the status field, and the overlap check shows the IP in both lists but not the order of events. With more time I'd parse the `sc-status` field directly and compare timestamps.
 - MITRE ATT&CK: T1110 (Brute Force).
+
+### Screenshots
+
+**Step 1: Hash verification**
+
+<img width="1808" height="508" alt="step1-hash-verification" src="https://github.com/user-attachments/assets/b9372e29-e390-4133-9429-9d726e20b1c5" />
+
+**Step 2: Log header fields**
+
+<img width="752" height="322" alt="step2-log-header-fields" src="https://github.com/user-attachments/assets/6a153836-6dcc-4a3d-a698-714e2a940711" />
+
+**Step 4: Failed logins grouped by IP**
+
+<img width="730" height="430" alt="step4-failed-logins-by-ip" src="https://github.com/user-attachments/assets/7c1b6e9f-26f8-4134-af77-05456cff4cca" />
+
+**Step 5: Successful logins**
+
+<img width="736" height="438" alt="step5-successful-logins" src="https://github.com/user-attachments/assets/62982634-65ab-4036-9683-6cb3001fa355" />
+
+**Step 6: Overlap check**
+
+<img width="748" height="424" alt="step6-overlap-check" src="https://github.com/user-attachments/assets/fff10a2d-6f9e-4c18-8065-c8af5ca068ef" />
+
+**Step 7: IP geolocation**
+
+<img width="762" height="458" alt="step7-ip-geolocation" src="https://github.com/user-attachments/assets/29969536-91a0-4ed4-a413-a49677c4d793" />
