@@ -47,11 +47,11 @@ PowerShell (Get-FileHash, Select-String, Measure-Object, Group-Object), ipinfo.i
 
 **Step 4: Failed logins grouped by IP**
 
-<img width="730" height="430" alt="step4-failed-logins-by-ip" src="https://github.com/user-attachments/assets/7c1b6e9f-26f8-4134-af77-05456cff4cca" />
+<img width="2012" height="332" alt="step4-failed-logins-by-ip-clean" src="https://github.com/user-attachments/assets/8bf6aeed-abe5-4d39-937e-dbc9016edb64" />
 
 **Step 5: Successful logins**
 
-<img width="736" height="438" alt="step5-successful-logins" src="https://github.com/user-attachments/assets/62982634-65ab-4036-9683-6cb3001fa355" />
+<img width="1388" height="102" alt="step5-successful-logins-clean" src="https://github.com/user-attachments/assets/4ee81744-a54c-45bc-a780-0a32384922f1" />
 
 **Step 6: Overlap check**
 
